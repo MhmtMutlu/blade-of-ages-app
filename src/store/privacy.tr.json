@@ -1,0 +1,13 @@
+{
+ "meta": "Yürürlük ve son güncelleme: {{LEGAL_DATE}}",
+ "replace": [
+  [
+   "verilen elmas miktarı,",
+   "verilen elmas miktarı ve öğeler (ör. görünüm, diyar seti parçaları, Premium hakkı), ilk alım bonusunun uygulanıp uygulanmadığı, geri yüklemede ürünün hangi oyun hesabına taşındığı,"
+  ],
+  [
+   "Satın almaları doğrulamak, elmasları hesabına eklemek, iadeleri ve muhasebeyi yürütmek",
+   "Satın almaları doğrulamak, elmasları ve satın alınan öğeleri hesabına eklemek, geri yüklemeyi, iadeleri ve muhasebeyi yürütmek"
+  ]
+ ]
+}

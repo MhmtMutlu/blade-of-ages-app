@@ -33,6 +33,14 @@ CSP = ("default-src 'self'; img-src 'self' data:; style-src 'self'; script-src '
        "connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'")
 ROMAN = ["I", "II", "III", "IV", "V"]
 SRC = ROOT / "src"
+# Rewarded ads (game docs/07): the legal pages that describe the ad data flow wait in src/ads/ and replace their src/
+# twins only when data/facts.json "rewardedAds" is true, set on the day the app build with ads enabled is released.
+ADS_SRC = SRC / "ads"
+ADS_LIVE = FACTS.get("rewardedAds") is True
+# Store bundles (game docs/07 §Paket kararı): src/store/<page>.<lang>.json patches the chosen text (exact replacements,
+# each found once, and the meta line) when "storeBundles" is true, set on the day the products go live in App Store Connect.
+STORE_SRC = SRC / "store"
+STORE_LIVE = FACTS.get("storeBundles") is True
 
 # page id: {lang: path under the language prefix}; "*" is every other language. A document page exists in a language
 # only when src/<page>.<lang>.html does (kvkk is Turkish law, so it is Turkish only).
@@ -349,7 +357,29 @@ def build_home(lang: str) -> str:
 
 def doc_body(page: str, lang: str) -> str:
     """The page's hand-written body fragment with its placeholders filled; an unknown placeholder is a build error."""
-    text = (SRC / f"{page}.{lang}.html").read_text(encoding="utf-8").replace("{{CONTACT}}", esc(SITE["contact"]))
+    source = ADS_SRC / f"{page}.{lang}.html" if ADS_LIVE and (ADS_SRC / f"{page}.{lang}.html").exists() else SRC / f"{page}.{lang}.html"
+    text = source.read_text(encoding="utf-8").replace("{{CONTACT}}", esc(SITE["contact"]))
+    patch_file = STORE_SRC / f"{page}.{lang}.json"
+    if STORE_LIVE and patch_file.exists():
+        patch = json.loads(patch_file.read_text(encoding="utf-8"))
+        if patch.get("meta"):
+            text, n = re.subn(r'<p class="meta">.*?</p>', lambda _: f'<p class="meta">{patch["meta"]}</p>', text, count=1)
+            if n != 1:
+                errors.append(f"{patch_file.relative_to(ROOT)}: no meta line in {source.relative_to(ROOT)}")
+        for old, new in patch.get("replace", []):
+            if text.count(old) != 1:
+                errors.append(f"{patch_file.relative_to(ROOT)}: found {text.count(old)}x in {source.relative_to(ROOT)}: {old[:60]}")
+                continue
+            text = text.replace(old, new)
+    # Version of the terms: 1 plus each change set that is live (ads, store).
+    text = text.replace("{{TERMS_VERSION}}", str(1 + int(ADS_LIVE) + int(STORE_LIVE)))
+    if "{{LEGAL_DATE}}" in text:
+        # The effective date of the live change sets, written per language in facts.json (never guessed).
+        date = (FACTS.get("legalDate") or {}).get(lang)
+        if not date:
+            errors.append(f"{source.relative_to(ROOT)}: facts.json legalDate.{lang} is missing")
+            date = ""
+        text = text.replace("{{LEGAL_DATE}}", esc(date))
 
     def link(m: re.Match) -> str:
         target = m.group(1)

@@ -1,0 +1,13 @@
+{
+ "meta": "6698 sayılı Kişisel Verilerin Korunması Kanunu m.10 uyarınca · Son güncelleme: {{LEGAL_DATE}}",
+ "replace": [
+  [
+   "uygulama içi satın alma kayıtları: işlem kimliği, ürün, elmas miktarı, satın alma ve iade zamanı;",
+   "uygulama içi satın alma kayıtları: işlem kimliği, ürün, verilen elmas miktarı ve öğeler (ör. görünüm, diyar seti parçaları, Premium hakkı), ilk alım bonusunun uygulanıp uygulanmadığı, satın alma ve iade zamanı, geri yüklemede ürünün taşındığı oyun hesabı;"
+  ],
+  [
+   "Satın almaların doğrulanması, bakiyenin yönetimi, iade ve muhasebe",
+   "Satın almaların doğrulanması, elmasların ve satın alınan öğelerin verilmesi, bakiyenin yönetimi, geri yükleme, iade ve muhasebe"
+  ]
+ ]
+}

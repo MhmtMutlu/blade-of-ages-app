@@ -1,0 +1,13 @@
+{
+ "meta": "Effective and last updated: {{LEGAL_DATE}}",
+ "replace": [
+  [
+   "the number of diamonds granted,",
+   "the number of diamonds and the items granted (e.g. a look, realm set pieces, the Premium entitlement), whether the first-purchase bonus applied, which game account a product was moved to on Restore,"
+  ],
+  [
+   "Verifying purchases, adding diamonds to your account, handling refunds and bookkeeping",
+   "Verifying purchases, adding diamonds and purchased items to your account, handling restores, refunds and bookkeeping"
+  ]
+ ]
+}

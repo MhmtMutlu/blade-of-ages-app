@@ -1,6 +1,12 @@
 {
  "_doc": "Single source of truth for every fact the site, the JSON-LD and llms.txt state. Numbers are never written into the text; the text uses {placeholders}. build.py compares the values marked (game) with the game repository (../blades-of-ages or $AOB_GAME_REPO) and fails on a mismatch. stage: prelaunch -> preorder -> live (README).",
  "stage": "prelaunch",
+ "_rewardedAds": "Ödüllü reklam (oyun deposu docs/07). false: gizlilik, KVKK ve koşullar src/ altındaki reklamsız metinle derlenir. true yalnız reklamı açık uygulama sürümü yayımlandığı gün: o zaman src/ads/ altındaki reklamlı metinler kullanılır.",
+ "rewardedAds": false,
+ "_storeBundles": "Paketler (oyun deposu docs/07 §Paket kararı, docs/30 §Paketler). false: koşullar, gizlilik ve KVKK yalnız elmas paketlerini anlatır. true yalnız ürünler App Store Connect'te sahibin onayıyla yayına girdiği gün: src/store/ altındaki değişiklikler uygulanır.",
+ "storeBundles": false,
+ "_legalDate": "rewardedAds ya da storeBundles açılınca hukuk sayfalarının yürürlük tarihi, dil başına yazıldığı gibi (ör. tr 15.12.2026, en 15 December 2026). Biri açıkken eksikse derleme durur.",
+ "legalDate": {},
  "appStoreId": null,
  "releaseDate": null,
  "developer": "mm-apps",

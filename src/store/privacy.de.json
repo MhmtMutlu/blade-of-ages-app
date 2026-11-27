@@ -1,0 +1,13 @@
+{
+ "meta": "Gültig ab und zuletzt aktualisiert: {{LEGAL_DATE}}",
+ "replace": [
+  [
+   "die Zahl der gutgeschriebenen Diamanten,",
+   "die Zahl der gutgeschriebenen Diamanten und die gewährten Gegenstände (z. B. ein Aussehen, Reichsset-Teile, die Premium-Berechtigung), ob der Erstkaufbonus galt, auf welches Spielkonto ein Produkt beim Wiederherstellen übertragen wurde,"
+  ],
+  [
+   "Käufe prüfen, Diamanten deinem Konto gutschreiben, Erstattungen und Buchhaltung abwickeln",
+   "Käufe prüfen, Diamanten und gekaufte Gegenstände deinem Konto gutschreiben, Wiederherstellungen, Erstattungen und Buchhaltung abwickeln"
+  ]
+ ]
+}

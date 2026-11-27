@@ -1,0 +1,13 @@
+{
+ "meta": "En vigueur et dernière mise à jour : {{LEGAL_DATE}}",
+ "replace": [
+  [
+   "le nombre de diamants accordés,",
+   "le nombre de diamants et les éléments accordés (par ex. une apparence, des pièces de set de royaume, le droit Premium), l'application du bonus de premier achat, le compte de jeu vers lequel un produit a été transféré lors d'une restauration,"
+  ],
+  [
+   "Vérifier les achats, ajouter les diamants à ton compte, traiter les remboursements et tenir la comptabilité",
+   "Vérifier les achats, ajouter les diamants et les éléments achetés à ton compte, traiter les restaurations, les remboursements et tenir la comptabilité"
+  ]
+ ]
+}
