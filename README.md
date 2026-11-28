@@ -91,6 +91,13 @@ python3 scripts/sync-game.py            # diyar verisi ve oyun metinleri
 - İngilizce arayüzle ekran görüntüleri (şimdi Türkçe; İngilizce sayfalar bunu bir notla söylüyor).
 - DNS (`bladeofages.mm-apps.com`) ve GitHub Pages.
 
+## app-ads.txt
+
+`app-ads.txt` AdMob doğrulaması içindir (27 Kasım 2026; oyun deposu `docs/07`, `YAPILACAKLAR.md` 1.0s). Satır Zirve ve
+Kilkule ile aynı (aynı AdMob hesabı, `pub-5300700575226416`). Google dosyayı App Store'daki geliştirici web sitesi alan
+adının **kökünde** arar: <https://bladeofages.mm-apps.com/app-ads.txt>. `build.py` bu dosyaya dokunmaz. Reklam kapalıyken
+yayında olması zararsızdır; yalnız bu yayıncının satıcı olduğunu söyler.
+
 ## Hukuk metinleri ve oyun birlikte değişir
 
 Oyuna şunlardan biri eklendiğinde aynı değişiklikte `src/privacy.*`, `src/kvkk.tr.html`, `src/terms.*`,
