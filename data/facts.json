@@ -1,195 +1,203 @@
 {
- "_doc": "Single source of truth for every fact the site, the JSON-LD and llms.txt state. Numbers are never written into the text; the text uses {placeholders}. build.py compares the values marked (game) with the game repository (../blades-of-ages or $AOB_GAME_REPO) and fails on a mismatch. stage: prelaunch -> preorder -> live (README).",
- "stage": "prelaunch",
- "_rewardedAds": "Ödüllü reklam (oyun deposu docs/07). false: gizlilik, KVKK ve koşullar src/ altındaki reklamsız metinle derlenir. true yalnız reklamı açık uygulama sürümü yayımlandığı gün: o zaman src/ads/ altındaki reklamlı metinler kullanılır.",
- "rewardedAds": false,
- "_storeBundles": "Paketler (oyun deposu docs/07 §Paket kararı, docs/30 §Paketler). false: koşullar, gizlilik ve KVKK yalnız elmas paketlerini anlatır. true yalnız ürünler App Store Connect'te sahibin onayıyla yayına girdiği gün: src/store/ altındaki değişiklikler uygulanır.",
- "storeBundles": false,
- "_legalDate": "rewardedAds ya da storeBundles açılınca hukuk sayfalarının yürürlük tarihi, dil başına yazıldığı gibi (ör. tr 15.12.2026, en 15 December 2026). Biri açıkken eksikse derleme durur.",
- "legalDate": {},
- "appStoreId": null,
- "releaseDate": null,
- "developer": "mm-apps",
- "platforms": [
-  "iPhone",
-  "iPad"
- ],
- "appLanguages": [
-  "tr",
-  "en",
-  "ja",
-  "ko",
-  "zh-Hant",
-  "de",
-  "fr"
- ],
- "counts": {
-  "eras": 5,
-  "realms": 12,
-  "maps": 120,
-  "heroes": 21,
-  "mapsPerRealm": 10
- },
- "eras": [
-  {
-   "id": "era_1",
-   "realms": [
-    "gobeklitepe",
-    "sumer"
-   ],
-   "bosses": [
-    "akbaba_ana",
-    "humbaba"
-   ],
-   "guardian": "tufan_titani",
-   "revealed": true,
-   "ground": "gobeklitepe",
-   "art": [
-    {
-     "img": "teras",
-     "w": 400,
-     "role": "set"
-    },
-    {
-     "img": "akbaba-ana",
-     "w": 480,
-     "role": "boss"
-    },
-    {
-     "img": "humbaba",
-     "w": 480,
-     "role": "boss2"
-    },
-    {
-     "img": "kil-golem",
-     "w": 240,
-     "role": "minion"
-    }
-   ]
+  "_doc": "Single source of truth for every fact the site, the JSON-LD and llms.txt state. Numbers are never written into the text; the text uses {placeholders}. build.py compares the values marked (game) with the game repository (../blades-of-ages or $AOB_GAME_REPO) and fails on a mismatch. stage: prelaunch -> preorder -> live (README).",
+  "stage": "prelaunch",
+  "_rewardedAds": "Ödüllü reklam (oyun deposu docs/07). false: gizlilik, KVKK ve koşullar src/ altındaki reklamsız metinle derlenir. true yalnız reklamı açık uygulama sürümü yayımlandığı gün: o zaman src/ads/ altındaki reklamlı metinler kullanılır.",
+  "rewardedAds": true,
+  "_storeBundles": "Paketler (oyun deposu docs/07 §Paket kararı, docs/30 §Paketler). false: koşullar, gizlilik ve KVKK yalnız elmas paketlerini anlatır. true yalnız ürünler App Store Connect'te sahibin onayıyla yayına girdiği gün: src/store/ altındaki değişiklikler uygulanır.",
+  "storeBundles": false,
+  "_legalDate": "rewardedAds ya da storeBundles açılınca hukuk sayfalarının yürürlük tarihi, dil başına yazıldığı gibi (ör. tr 15.12.2026, en 15 December 2026). Biri açıkken eksikse derleme durur.",
+  "legalDate": {
+    "tr": "29.11.2026",
+    "en": "29 November 2026",
+    "ja": "2026年11月29日",
+    "ko": "2026년 11월 29일",
+    "zh-Hant": "2026 年 11 月 29 日",
+    "de": "29. November 2026",
+    "fr": "29 novembre 2026"
   },
-  {
-   "id": "era_2",
-   "realms": [
+  "appStoreId": null,
+  "releaseDate": null,
+  "developer": "mm-apps",
+  "platforms": [
+    "iPhone",
+    "iPad"
+  ],
+  "appLanguages": [
+    "tr",
+    "en",
+    "ja",
+    "ko",
+    "zh-Hant",
+    "de",
+    "fr"
+  ],
+  "counts": {
+    "eras": 5,
+    "realms": 12,
+    "maps": 120,
+    "heroes": 21,
+    "mapsPerRealm": 10
+  },
+  "eras": [
+    {
+      "id": "era_1",
+      "realms": [
+        "gobeklitepe",
+        "sumer"
+      ],
+      "bosses": [
+        "akbaba_ana",
+        "humbaba"
+      ],
+      "guardian": "tufan_titani",
+      "revealed": true,
+      "ground": "gobeklitepe",
+      "art": [
+        {
+          "img": "teras",
+          "w": 400,
+          "role": "set"
+        },
+        {
+          "img": "akbaba-ana",
+          "w": 480,
+          "role": "boss"
+        },
+        {
+          "img": "humbaba",
+          "w": 480,
+          "role": "boss2"
+        },
+        {
+          "img": "kil-golem",
+          "w": 240,
+          "role": "minion"
+        }
+      ]
+    },
+    {
+      "id": "era_2",
+      "realms": [
+        "misir",
+        "yunan",
+        "hitit"
+      ],
+      "bosses": [
+        "apep",
+        "medusa",
+        "illuyanka"
+      ],
+      "guardian": "kum_firtina_hidrasi",
+      "revealed": true,
+      "ground": "misir",
+      "art": [
+        {
+          "img": "tapinak",
+          "w": 400,
+          "role": "set"
+        },
+        {
+          "img": "apep",
+          "w": 480,
+          "role": "boss"
+        },
+        {
+          "img": "medusa",
+          "w": 480,
+          "role": "boss2"
+        },
+        {
+          "img": "mumya",
+          "w": 240,
+          "role": "minion"
+        }
+      ]
+    },
+    {
+      "id": "era_3",
+      "realms": [
+        "iskandinav",
+        "turk_altay",
+        "kelt"
+      ],
+      "bosses": [
+        "fenrir",
+        "erlik_golgesi",
+        "balor"
+      ],
+      "guardian": "kara_boran",
+      "revealed": true,
+      "ground": "iskandinav",
+      "art": [
+        {
+          "img": "fenrir",
+          "w": 480,
+          "role": "boss"
+        },
+        {
+          "img": "draugr",
+          "w": 240,
+          "role": "minion"
+        },
+        {
+          "img": "buz-kurdu",
+          "w": 240,
+          "role": "minion2"
+        }
+      ]
+    },
+    {
+      "id": "era_4",
+      "realms": [
+        "japon",
+        "cin",
+        "mezoamerika"
+      ],
+      "bosses": [],
+      "guardian": "tutulma_yiyicisi",
+      "revealed": false
+    },
+    {
+      "id": "era_5",
+      "realms": [
+        "silik"
+      ],
+      "bosses": [],
+      "guardian": "silik",
+      "revealed": false
+    }
+  ],
+  "heroShowcase": [
+    "kaya",
+    "nefertari",
+    "muwatalli",
+    "antiope",
+    "sigrun",
+    "tomoe",
+    "tomris",
+    "itzel",
+    "jin"
+  ],
+  "realmsLive": [
+    "gobeklitepe",
+    "sumer",
     "misir",
     "yunan",
-    "hitit"
-   ],
-   "bosses": [
-    "apep",
-    "medusa",
-    "illuyanka"
-   ],
-   "guardian": "kum_firtina_hidrasi",
-   "revealed": true,
-   "ground": "misir",
-   "art": [
-    {
-     "img": "tapinak",
-     "w": 400,
-     "role": "set"
-    },
-    {
-     "img": "apep",
-     "w": 480,
-     "role": "boss"
-    },
-    {
-     "img": "medusa",
-     "w": 480,
-     "role": "boss2"
-    },
-    {
-     "img": "mumya",
-     "w": 240,
-     "role": "minion"
-    }
-   ]
-  },
-  {
-   "id": "era_3",
-   "realms": [
-    "iskandinav",
-    "turk_altay",
-    "kelt"
-   ],
-   "bosses": [
-    "fenrir",
-    "erlik_golgesi",
-    "balor"
-   ],
-   "guardian": "kara_boran",
-   "revealed": true,
-   "ground": "iskandinav",
-   "art": [
-    {
-     "img": "fenrir",
-     "w": 480,
-     "role": "boss"
-    },
-    {
-     "img": "draugr",
-     "w": 240,
-     "role": "minion"
-    },
-    {
-     "img": "buz-kurdu",
-     "w": 240,
-     "role": "minion2"
-    }
-   ]
-  },
-  {
-   "id": "era_4",
-   "realms": [
-    "japon",
-    "cin",
-    "mezoamerika"
-   ],
-   "bosses": [],
-   "guardian": "tutulma_yiyicisi",
-   "revealed": false
-  },
-  {
-   "id": "era_5",
-   "realms": [
-    "silik"
-   ],
-   "bosses": [],
-   "guardian": "silik",
-   "revealed": false
+    "hitit",
+    "iskandinav"
+  ],
+  "realmSlugs": {
+    "gobeklitepe": "gobekli-tepe",
+    "sumer": "sumer",
+    "misir": "egypt",
+    "yunan": "greece",
+    "hitit": "hittite",
+    "iskandinav": "norse",
+    "turk_altay": "turkic-altai",
+    "kelt": "celtic",
+    "japon": "japan",
+    "cin": "china",
+    "mezoamerika": "mesoamerica",
+    "silik": "silik"
   }
- ],
- "heroShowcase": [
-  "kaya",
-  "nefertari",
-  "muwatalli",
-  "antiope",
-  "sigrun",
-  "tomoe",
-  "tomris",
-  "itzel",
-  "jin"
- ],
- "realmsLive": [
-  "gobeklitepe",
-  "sumer",
-  "misir",
-  "yunan",
-  "hitit",
-  "iskandinav"
- ],
- "realmSlugs": {
-  "gobeklitepe": "gobekli-tepe",
-  "sumer": "sumer",
-  "misir": "egypt",
-  "yunan": "greece",
-  "hitit": "hittite",
-  "iskandinav": "norse",
-  "turk_altay": "turkic-altai",
-  "kelt": "celtic",
-  "japon": "japan",
-  "cin": "china",
-  "mezoamerika": "mesoamerica",
-  "silik": "silik"
- }
 }
